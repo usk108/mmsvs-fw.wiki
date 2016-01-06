@@ -4,7 +4,3 @@ Welcome to the mmsvs-fw wiki!
 ![顔表示モード](https://github.com/usk108/mmsvs-fw/wiki/images/face_mode.jpg)
 ![音声テキスト化モード](https://github.com/usk108/mmsvs-fw/wiki/images/face_mode.jpg)
 ![用語解説モード](https://github.com/usk108/mmsvs-fw/wiki/images/face_mode.jpg)
-
-
-
-
